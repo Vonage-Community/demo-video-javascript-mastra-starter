@@ -17,7 +17,7 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@mastra/core": "1.64.0",
+    "@mastra/core": "1.68.0",
     "@mastra/duckdb": "1.6.4",
     "@mastra/express": "^1.5.8",
     "@mastra/libsql": "1.22.3",
